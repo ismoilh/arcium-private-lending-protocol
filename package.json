@@ -38,7 +38,7 @@
     "@noble/curves": "^1.0.0",
     "@solana/spl-token": "^0.3.8",
     "@solana/web3.js": "^1.87.6",
-    "anchor": "^1.4.1",
+    "anchor": "^1.4.2",
     "axios": "^1.6.0",
     "bcrypt": "^5.1.0",
     "bs58": "^5.0.0",
