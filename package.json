@@ -40,7 +40,7 @@
     "@solana/web3.js": "^1.87.6",
     "anchor": "^1.4.1",
     "axios": "^1.6.0",
-    "bcrypt": "^5.1.0",
+    "bcrypt": "^6.0.0",
     "bs58": "^5.0.0",
     "class-transformer": "^0.5.1",
     "class-validator": "^0.14.0",
