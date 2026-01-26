@@ -47,7 +47,7 @@
     "compression": "^1.7.4",
     "crypto": "^1.0.1",
     "helmet": "^7.0.0",
-    "lodash": "^4.17.21",
+    "lodash": "^4.17.23",
     "magic-router-sdk": "^1.0.10",
     "passport": "^0.6.0",
     "passport-jwt": "^4.0.1",
